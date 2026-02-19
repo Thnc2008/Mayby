@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <title>เคล็ดลับการใช้งาน Canva - MAYBY</title>
+    <style>
+        body {
+            font-family: 'Tahoma', sans-serif;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            height: 100vh;
+            overflow: hidden;
+            /* พื้นหลังไล่สีเคลื่อนไหวสไตล์ MAYBY */
+            background: linear-gradient(135deg, #00C4CC, #7D2AE8, #00C4CC, #7D2AE8);
+            background-size: 400% 400%;
+            background-attachment: fixed;
+            animation: gradientBG 15s ease infinite;
+        }
+
+        @keyframes gradientBG {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        header {
+            background-color: rgba(255, 255, 255, 0.85);
+            border-bottom: 1px solid rgba(0,0,0,0.1);
+            padding: 15px 30px;
+            display: flex;
+            align-items: center;
+            backdrop-filter: blur(5px);
+            z-index: 10;
+        }
+
+        .nav-left {
+            margin-right: auto; 
+            font-weight: bold;
+            text-decoration: none;
+            font-size: 32px;
+            letter-spacing: 1px;
+            background: linear-gradient(to right, #00C4CC, #7D2AE8);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            display: inline-block;
+        }
+
+        header a {
+            text-decoration: none;
+            color: #333;
+            margin-left: 15px;
+            font-size: 14px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+        
+        header a:hover { color: #00C4CC; }
+        header a.active { color: #7D2AE8; }
+
+        .main-container {
+            display: flex;
+            flex: 1;
+            overflow: hidden;
+        }
+
+        .content {
+            flex: 1;
+            padding: 40px;
+            overflow-y: auto;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        /* กรอบเนื้อหากระจกฝ้า */
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(15px);
+            padding: 50px;
+            border-radius: 30px;
+            border: 1px solid rgba(255, 255, 255, 0.4);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+            max-width: 850px;
+            width: 100%;
+            text-align: left;
+            margin-bottom: 40px;
+        }
+
+        h1 { font-size: 36px; margin-top: 0; color: #333; text-align: center; margin-bottom: 30px; }
+        
+        /* สไตล์ส่วนของเคล็ดลับ */
+        .tip-section {
+            margin-bottom: 35px;
+        }
+
+        .tip-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 15px;
+            border-bottom: 2px solid #00C4CC;
+            padding-bottom: 10px;
+        }
+
+        .tip-header h3 {
+            margin: 0;
+            color: #7D2AE8;
+            font-size: 24px;
+        }
+
+        .tip-icon {
+            font-size: 28px;
+            margin-right: 15px;
+        }
+
+        .tip-content {
+            color: #444;
+            font-size: 17px;
+            line-height: 1.8;
+            background: rgba(255,255,255,0.4);
+            padding: 20px;
+            border-radius: 15px;
+        }
+
+        .tip-content b { color: #008f94; }
+
+        .sidebar {
+            width: 170px;
+            display: flex;
+            flex-direction: column;
+            border-left: 1px solid rgba(0,0,0,0.1);
+            background-color: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(10px);
+        }
+
+        .sidebar-box {
+            padding: 18px 10px;
+            border-bottom: 1px solid rgba(0,0,0,0.05);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            font-size: 13px;
+            transition: 0.3s;
+            text-decoration: none; 
+            color: #333;
+        }
+
+        .sidebar-box:hover { background-color: #00C2CC; color: #fff; }
+        .sidebar-box.active { color: #fff; font-weight: bold; background-color: #00C4CC; }
+
+    </style>
+</head>
+<body>
+
+    <header>
+        <a href="index.html" class="nav-left">MAYBY</a>
+        <a href="ดาวน์โหลด.html">ดาวน์โหลด Canva</a>
+        <a href="ดาวน์โหลด PDF.html">ดาวน์โหลด PDF</a>
+        <a href="เกี่ยวกับเรา.html">เกี่ยวกับเรา</a>
+        <a href="ติดต่อเรา.html">ติดต่อ</a>
+        <a href="แจ้งปัญหา.html">แจ้งปัญหา</a>
+    </header>
+
+    <div class="main-container">
+        <div class="content">
+            <div class="glass-card">
+                <h1>เคล็ดลับการใช้งาน Canva</h1>
+
+                <div class="tip-section">
+                    <div class="tip-header">
+                        <span class="tip-icon">💡</span>
+                        <h3>เครื่องมือพื้นฐานเพื่อความไว</h3>
+                    </div>
+                    <div class="tip-content">
+                        <b>• คีย์ลัด (Shortcuts):</b> ใช้คีย์บอร์ดลัดเพื่อลดเวลา เช่น <b>T</b> (ข้อความ), <b>R</b> (สี่เหลี่ยม), <b>C</b> (วงกลม), <b>L</b> (เส้น)<br>
+                        <b>• Drag-and-Drop:</b> ลากรูปภาพจากเครื่องคอมพิวเตอร์ลงไปในเทมเพลตได้ทันที<br>
+                        <b>• ลบพื้นหลัง (Background Remover):</b> ใช้ฟีเจอร์ลบพื้นหลังเพียงคลิกเดียว (สำหรับผู้ใช้ Pro)<br>
+                        <b>• จัดการเลเยอร์:</b> ใช้การ <b>"ล็อก" (Lock)</b> วัตถุที่ไม่อยากให้เคลื่อนไหว และใช้การ <b>"จัดกลุ่ม" (Group)</b> เพื่อย้ายวัตถุหลายชิ้นพร้อมกัน
+                    </div>
+                </div>
+
+                <div class="tip-section">
+                    <div class="tip-header">
+                        <span class="tip-icon">✨</span>
+                        <h3>การออกแบบให้สวยงาม</h3>
+                    </div>
+                    <div class="tip-content">
+                        <b>• จับคู่ฟอนต์:</b> ไม่ควรใช้ฟอนต์เกิน 2-3 แบบในหนึ่งงาน เพื่อความสะอาดตา<br>
+                        <b>• ใช้ Frame/Grid:</b> ใส่รูปภาพลงในกรอบ (Frame) เพื่อให้ภาพเป็นรูปทรงต่างๆ อย่างมืออาชีพ<br>
+                        <b>• คุมโทนสี:</b> ใช้เครื่องมือ "Photo Colors" ดูดสีจากรูปหลักมาใช้กับฟอนต์เพื่อให้งานดูเป็นธีมเดียวกัน
+                    </div>
+                </div>
+
+                <div class="tip-section">
+                    <div class="tip-header">
+                        <span class="tip-icon">🚀</span>
+                        <h3>ฟีเจอร์เด็ดระดับโปร</h3>
+                    </div>
+                    <div class="tip-content">
+                        <b>• Smart Mockups:</b> จำลองภาพสินค้าหรือโลโก้ลงบนวัตถุจริง (เช่น เสื้อ แก้ว หรือจอมือถือ)<br>
+                        <b>• Magic Resize:</b> เปลี่ยนขนาดงานดีไซน์เป็นขนาดต่างๆ (เช่น IG Story เปลี่ยนเป็น FB Post) ได้ทันทีในคลิกเดียว
+                    </div>
+                </div>
+
+                <div class="tip-section">
+                    <div class="tip-header">
+                        <span class="tip-icon">👥</span>
+                        <h3>การทำงานเป็นทีม</h3>
+                    </div>
+                    <div class="tip-content">
+                        <b>• แชร์ลิงก์แก้ไข:</b> เชิญสมาชิกในทีมเข้ามาแก้ไขงานพร้อมกันแบบเรียลไทม์<br>
+                        <b>• คอมเมนต์งาน:</b> ใช้ฟีเจอร์เพิ่มคอมเมนต์เพื่อสื่อสารและตรวจทานงานกันภายในแอป
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="sidebar">
+            <a href="Canva คืออะไร.html" class="sidebar-box">Canva คืออะไร</a>
+            <a href="วิธีการใช้งานเบื้องต้น.html" class="sidebar-box">วิธีใช้งานเบื้องต้น</a>
+            <a href="เคล็ดลับการใช้งาน canva.html" class="sidebar-box active">เคล็ดลับการใช้งาน Canva</a>
+            <a href="วิธีการแทรกรูปภาพ.html" class="sidebar-box">วิธีการแทรกรูปและวิดีโอ</a>
+            <a href="ตั้งค่า Accout setting.html" class="sidebar-box">ตั้งค่า account setting</a>
+            <a href="วิธีการดาวน์โหลดไอคอน.html" class="sidebar-box">วิธีการดาวน์โหลดไอคอน</a>
+            <a href="ทำความรู้จักเครื่องมือ.html" class="sidebar-box">ทำความรู้จักเครื่องมือ</a>
+            <a href="ส่วนประกอบของ canva.html" class="sidebar-box">ส่วนประกอบของ Canva</a>
+            <a href="Canva Free Or Pro.html" class="sidebar-box">Canva Free or Pro</a>
+        </div>
+    </div>
+
+</body>
+</html>

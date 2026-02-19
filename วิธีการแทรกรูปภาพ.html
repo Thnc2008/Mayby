@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <title>วิธีการแทรกรูปและวิดีโอ - MAYBY</title>
+    <style>
+        body {
+            font-family: 'Tahoma', sans-serif;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            height: 100vh;
+            overflow: hidden;
+            /* พื้นหลังไล่สีเคลื่อนไหวสไตล์ MAYBY */
+            background: linear-gradient(135deg, #00C4CC, #7D2AE8, #00C4CC, #7D2AE8);
+            background-size: 400% 400%;
+            background-attachment: fixed;
+            animation: gradientBG 15s ease infinite;
+        }
+
+        @keyframes gradientBG {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        header {
+            background-color: rgba(255, 255, 255, 0.85);
+            border-bottom: 1px solid rgba(0,0,0,0.1);
+            padding: 15px 30px;
+            display: flex;
+            align-items: center;
+            backdrop-filter: blur(5px);
+            z-index: 10;
+        }
+
+        .nav-left {
+            margin-right: auto; 
+            font-weight: bold;
+            text-decoration: none;
+            font-size: 32px;
+            letter-spacing: 1px;
+            background: linear-gradient(to right, #00C4CC, #7D2AE8);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            display: inline-block;
+        }
+
+        header a {
+            text-decoration: none;
+            color: #333;
+            margin-left: 15px;
+            font-size: 14px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+        
+        header a:hover { color: #00C4CC; }
+        header a.active { color: #7D2AE8; }
+
+        .main-container {
+            display: flex;
+            flex: 1;
+            overflow: hidden;
+        }
+
+        .content {
+            flex: 1;
+            padding: 40px;
+            overflow-y: auto;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        /* กรอบเนื้อหากระจกฝ้า */
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(15px);
+            padding: 50px;
+            border-radius: 30px;
+            border: 1px solid rgba(255, 255, 255, 0.4);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+            max-width: 850px;
+            width: 100%;
+            text-align: left;
+            margin-bottom: 40px;
+        }
+
+        h1 { font-size: 36px; margin-top: 0; color: #333; text-align: center; margin-bottom: 30px; }
+        
+        .feature-block {
+            margin-bottom: 30px;
+            padding: 20px;
+            background: rgba(255, 255, 255, 0.3);
+            border-radius: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.5);
+        }
+
+        .feature-block h3 {
+            margin-top: 0;
+            color: #7D2AE8;
+            border-left: 5px solid #00C4CC;
+            padding-left: 15px;
+            font-size: 22px;
+        }
+
+        .feature-block p {
+            color: #444;
+            font-size: 16px;
+            line-height: 1.8;
+            margin-bottom: 0;
+            margin-left: 20px;
+        }
+
+        .sidebar {
+            width: 170px;
+            display: flex;
+            flex-direction: column;
+            border-left: 1px solid rgba(0,0,0,0.1);
+            background-color: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(10px);
+        }
+
+        .sidebar-box {
+            padding: 18px 10px;
+            border-bottom: 1px solid rgba(0,0,0,0.05);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            font-size: 13px;
+            transition: 0.3s;
+            text-decoration: none; 
+            color: #333;
+        }
+
+        .sidebar-box:hover { background-color: #00C2CC; color: #fff; }
+        .sidebar-box.active { color: #fff; font-weight: bold; background-color: #00C4CC; }
+
+    </style>
+</head>
+<body>
+
+    <header>
+        <a href="index.html" class="nav-left">MAYBY</a>
+        <a href="ดาวน์โหลด.html">ดาวน์โหลด Canva</a>
+        <a href="ดาวน์โหลด PDF.html">ดาวน์โหลด PDF</a>
+        <a href="เกี่ยวกับเรา.html">เกี่ยวกับเรา</a>
+        <a href="ติดต่อเรา.html">ติดต่อ</a>
+        <a href="แจ้งปัญหา.html">แจ้งปัญหา</a>
+    </header>
+
+    <div class="main-container">
+        <div class="content">
+            <div class="glass-card">
+                <h1>วิธีการแทรกรูปและวิดีโอ</h1>
+
+                <div class="feature-block">
+                    <h3>🖼️ การอัปโหลดรูปภาพของคุณเอง</h3>
+                    <p>
+                        1. คลิกเมนู <b>"อัปโหลด" (Uploads)</b> ทางแถบเครื่องมือด้านซ้าย<br>
+                        2. คลิกปุ่ม <b>"อัปโหลดไฟล์" (Upload files)</b> สีม่วง<br>
+                        3. เลือกรูปภาพจากคอมพิวเตอร์หรือมือถือของคุณ<br>
+                        4. คลิกที่รูปภาพเพื่อให้รูปไปอยู่ในหน้างาน และลากที่มุมเพื่อปรับขนาด
+                    </p>
+                </div>
+
+                <div class="feature-block">
+                    <h3>🔍 การใช้รูปภาพจากคลัง Canva</h3>
+                    <p>
+                        1. ไปที่แท็บ <b>"องค์ประกอบ" (Elements)</b> หรือ "รูปภาพ" (Photos)<br>
+                        2. พิมพ์คีย์เวิร์ดที่ต้องการในช่องค้นหา<br>
+                        3. คลิกหรือลากรูปภาพมาวางในงานออกแบบได้ทันที
+                    </p>
+                </div>
+
+                <div class="feature-block">
+                    <h3>🔄 การแทนที่รูปภาพในเทมเพลต</h3>
+                    <p>
+                        • คลิกที่รูปภาพเดิมในเทมเพลต<br>
+                        • ลากรูปภาพใหม่มาวางทับ หรือเลือกเมนู <b>"แทนที่รูปภาพ" (Replace image)</b>
+                    </p>
+                </div>
+
+                <div class="feature-block">
+                    <h3>🔳 การใช้กรอบ (Frames) จัดรูปทรง</h3>
+                    <p>
+                        1. ไปที่ "องค์ประกอบ" ค้นหาคำว่า <b>"กรอบ" (Frames)</b><br>
+                        2. เลือกรูปทรงที่ต้องการแล้ววางลงในงาน<br>
+                        3. ลากรูปภาพมาวางภายในกรอบ รูปภาพจะตัดเข้ากรอบโดยอัตโนมัติ
+                    </p>
+                </div>
+
+                <div class="feature-block">
+                    <h3>🌌 การแทรกภาพเป็นพื้นหลัง</h3>
+                    <p>
+                        • คลิกขวาที่รูปภาพที่อัปโหลดเข้ามา<br>
+                        • เลือก <b>"ตั้งค่าภาพเป็นพื้นหลัง" (Set image as background)</b>
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="sidebar">
+            <a href="Canva คืออะไร.html" class="sidebar-box">Canva คืออะไร</a>
+            <a href="วิธีการใช้งานเบื้องต้น.html" class="sidebar-box">วิธีใช้งานเบื้องต้น</a>
+            <a href="เคล็ดลับการใช้งาน canva.html" class="sidebar-box">เคล็ดลับการใช้งาน Canva</a>
+            <a href="วิธีการแทรกรูปภาพ.html" class="sidebar-box active">วิธีการแทรกรูปและวิดีโอ</a>
+            <a href="ตั้งค่า Accout setting.html" class="sidebar-box">ตั้งค่า account setting</a>
+            <a href="วิธีการดาวน์โหลดไอคอน.html" class="sidebar-box">วิธีการดาวน์โหลดไอคอน</a>
+            <a href="ทำความรู้จักเครื่องมือ.html" class="sidebar-box">ทำความรู้จักเครื่องมือ</a>
+            <a href="ส่วนประกอบของ canva.html" class="sidebar-box">ส่วนประกอบของ Canva</a>
+            <a href="Canva Free Or Pro.html" class="sidebar-box">Canva Free or Pro</a>
+        </div>
+    </div>
+
+</body>
+</html>

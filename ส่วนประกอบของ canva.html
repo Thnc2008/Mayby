@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <title>ส่วนประกอบของ Canva - MAYBY</title>
+    <style>
+        body {
+            font-family: 'Tahoma', sans-serif;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            height: 100vh;
+            overflow: hidden;
+            /* พื้นหลังไล่สีเคลื่อนไหวสไตล์ MAYBY */
+            background: linear-gradient(135deg, #00C4CC, #7D2AE8, #00C4CC, #7D2AE8);
+            background-size: 400% 400%;
+            background-attachment: fixed;
+            animation: gradientBG 15s ease infinite;
+        }
+
+        @keyframes gradientBG {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        header {
+            background-color: rgba(255, 255, 255, 0.85);
+            border-bottom: 1px solid rgba(0,0,0,0.1);
+            padding: 15px 30px;
+            display: flex;
+            align-items: center;
+            backdrop-filter: blur(5px);
+            z-index: 10;
+        }
+
+        .nav-left {
+            margin-right: auto; 
+            font-weight: bold;
+            text-decoration: none;
+            font-size: 32px;
+            letter-spacing: 1px;
+            background: linear-gradient(to right, #00C4CC, #7D2AE8);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            display: inline-block;
+        }
+
+        header a {
+            text-decoration: none;
+            color: #333;
+            margin-left: 15px;
+            font-size: 14px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+        
+        header a:hover { color: #00C4CC; }
+
+        .main-container {
+            display: flex;
+            flex: 1;
+            overflow: hidden;
+        }
+
+        .content {
+            flex: 1;
+            padding: 40px;
+            overflow-y: auto;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        /* กรอบเนื้อหากระจกฝ้า */
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(15px);
+            padding: 50px;
+            border-radius: 30px;
+            border: 1px solid rgba(255, 255, 255, 0.4);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+            max-width: 850px;
+            width: 100%;
+            text-align: left;
+            margin-bottom: 40px;
+        }
+
+        h1 { font-size: 36px; margin-top: 0; color: #333; text-align: center; margin-bottom: 30px; }
+        
+        /* สไตล์ส่วนประกอบแต่ละชิ้น */
+        .component-box {
+            background: rgba(255, 255, 255, 0.4);
+            border-left: 5px solid #00C4CC;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 0 15px 15px 0;
+            transition: 0.3s;
+        }
+
+        .component-box:hover {
+            background: rgba(255, 255, 255, 0.6);
+            transform: translateX(10px);
+        }
+
+        .component-box h3 {
+            margin: 0 0 10px 0;
+            color: #7D2AE8;
+            font-size: 22px;
+            display: flex;
+            align-items: center;
+        }
+
+        .component-box h3 i {
+            font-size: 18px;
+            background: #7D2AE8;
+            color: white;
+            padding: 5px 10px;
+            border-radius: 8px;
+            margin-right: 12px;
+            font-style: normal;
+        }
+
+        .component-box p {
+            margin: 0;
+            color: #444;
+            font-size: 16px;
+            line-height: 1.6;
+        }
+
+        .sidebar {
+            width: 170px;
+            display: flex;
+            flex-direction: column;
+            border-left: 1px solid rgba(0,0,0,0.1);
+            background-color: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(10px);
+        }
+
+        .sidebar-box {
+            padding: 18px 10px;
+            border-bottom: 1px solid rgba(0,0,0,0.05);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            font-size: 13px;
+            transition: 0.3s;
+            text-decoration: none; 
+            color: #333;
+        }
+
+        .sidebar-box:hover { background-color: #00C2CC; color: #fff; }
+        .sidebar-box.active { color: #fff; font-weight: bold; background-color: #00C4CC; }
+
+    </style>
+</head>
+<body>
+
+    <header>
+        <a href="index.html" class="nav-left">MAYBY</a>
+        <a href="ดาวน์โหลด.html">ดาวน์โหลด Canva</a>
+        <a href="ดาวน์โหลด PDF.html">ดาวน์โหลด PDF</a>
+        <a href="เกี่ยวกับเรา.html">เกี่ยวกับเรา</a>
+        <a href="ติดต่อเรา.html">ติดต่อ</a>
+        <a href="แจ้งปัญหา.html">แจ้งปัญหา</a>
+    </header>
+
+    <div class="main-container">
+        <div class="content">
+            <div class="glass-card">
+                <h1>ส่วนประกอบของ Canva</h1>
+
+                <div class="component-box">
+                    <h3><i>1</i> แถบเมนูหลัก (Side Panel)</h3>
+                    <p>แถบเครื่องมือซ้ายมือสำหรับค้นหา Template, องค์ประกอบ (Elements), อัปโหลดไฟล์ (Uploads), ข้อความ (Text), และ Brand Kit</p>
+                </div>
+
+                <div class="component-box">
+                    <h3><i>2</i> พื้นที่ออกแบบ (Canvas)</h3>
+                    <p>บริเวณพื้นที่สีขาวขนาดใหญ่กลางหน้าจอ เป็นพื้นที่หลักสำหรับจัดวางและแก้ไขผลงานของคุณ</p>
+                </div>
+
+                <div class="component-box">
+                    <h3><i>3</i> แถบเครื่องมือด้านบน (Top Menu Bar)</h3>
+                    <p>ใช้สำหรับตั้งชื่อไฟล์, การแชร์ (Share), การดาวน์โหลด (Download), และปุ่มปรับขนาด (Magic Switch)</p>
+                </div>
+
+                <div class="component-box">
+                    <h3><i>4</i> องค์ประกอบ (Elements)</h3>
+                    <p>คลังวัตถุต่างๆ ที่ใช้ตกแต่งงาน เช่น กราฟิก, รูปทรง, กรอบรูป (Frames), สติกเกอร์ และภาพถ่าย</p>
+                </div>
+
+                <div class="component-box">
+                    <h3><i>5</i> เทมเพลต (Templates)</h3>
+                    <p>แม่แบบสำเร็จรูปที่แบ่งตามหมวดหมู่การใช้งาน เช่น Social Media, Presentation หรือ Infographic</p>
+                </div>
+
+                <div class="component-box">
+                    <h3><i>6</i> แถบจัดการมุมมอง (View Bar)</h3>
+                    <p>อยู่บริเวณมุมล่างขวา ใช้สำหรับ ย่อ-ขยาย (Zoom), การแสดงผลแบบ Grid View และการบันทึกประวัติ</p>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="sidebar">
+            <a href="Canva คืออะไร.html" class="sidebar-box">Canva คืออะไร</a>
+            <a href="วิธีการใช้งานเบื้องต้น.html" class="sidebar-box">วิธีใช้งานเบื้องต้น</a>
+            <a href="เคล็ดลับการใช้งาน canva.html" class="sidebar-box">เคล็ดลับการใช้งาน Canva</a>
+            <a href="วิธีการแทรกรูปภาพ.html" class="sidebar-box">วิธีการแทรกรูปและวิดีโอ</a>
+            <a href="ตั้งค่า Accout setting.html" class="sidebar-box">ตั้งค่า account setting</a>
+            <a href="วิธีการดาวน์โหลดไอคอน.html" class="sidebar-box">วิธีการดาวน์โหลดไอคอน</a>
+            <a href="ทำความรู้จักเครื่องมือ.html" class="sidebar-box">ทำความรู้จักเครื่องมือ</a>
+            <a href="ส่วนประกอบของ canva.html" class="sidebar-box active">ส่วนประกอบของ Canva</a>
+            <a href="Canva Free Or Pro.html" class="sidebar-box">Canva Free or Pro</a>
+        </div>
+    </div>
+
+</body>
+</html>

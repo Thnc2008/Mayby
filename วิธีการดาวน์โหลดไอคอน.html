@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <title>วิธีการดาวน์โหลดไอคอน - MAYBY</title>
+    <style>
+        body {
+            font-family: 'Tahoma', sans-serif;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            height: 100vh;
+            overflow: hidden;
+            /* พื้นหลังไล่สีเคลื่อนไหวสไตล์ MAYBY */
+            background: linear-gradient(135deg, #00C4CC, #7D2AE8, #00C4CC, #7D2AE8);
+            background-size: 400% 400%;
+            background-attachment: fixed;
+            animation: gradientBG 15s ease infinite;
+        }
+
+        @keyframes gradientBG {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        header {
+            background-color: rgba(255, 255, 255, 0.85);
+            border-bottom: 1px solid rgba(0,0,0,0.1);
+            padding: 15px 30px;
+            display: flex;
+            align-items: center;
+            backdrop-filter: blur(5px);
+            z-index: 10;
+        }
+
+        .nav-left {
+            margin-right: auto; 
+            font-weight: bold;
+            text-decoration: none;
+            font-size: 32px;
+            letter-spacing: 1px;
+            background: linear-gradient(to right, #00C4CC, #7D2AE8);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            display: inline-block;
+        }
+
+        header a {
+            text-decoration: none;
+            color: #333;
+            margin-left: 15px;
+            font-size: 14px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+        
+        header a:hover { color: #00C4CC; }
+        header a.active { color: #7D2AE8; }
+
+        .main-container {
+            display: flex;
+            flex: 1;
+            overflow: hidden;
+        }
+
+        .content {
+            flex: 1;
+            padding: 40px;
+            overflow-y: auto;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        /* กรอบเนื้อหากระจกฝ้า */
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(15px);
+            padding: 50px;
+            border-radius: 30px;
+            border: 1px solid rgba(255, 255, 255, 0.4);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+            max-width: 850px;
+            width: 100%;
+            text-align: left;
+            margin-bottom: 40px;
+        }
+
+        h1 { font-size: 36px; margin-top: 0; color: #333; text-align: center; margin-bottom: 30px; }
+        
+        .download-step {
+            margin-bottom: 20px;
+            padding: 15px 25px;
+            background: rgba(255, 255, 255, 0.4);
+            border-radius: 15px;
+            display: flex;
+            align-items: flex-start;
+        }
+
+        .step-num {
+            background: #7D2AE8;
+            color: white;
+            min-width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 15px;
+            font-weight: bold;
+            margin-top: 5px;
+        }
+
+        .step-text h3 {
+            margin: 0 0 5px 0;
+            color: #333;
+            font-size: 20px;
+        }
+
+        .step-text p {
+            margin: 0;
+            color: #444;
+            font-size: 16px;
+            line-height: 1.6;
+        }
+
+        /* ป้ายบอกประเภทไฟล์ */
+        .file-badge {
+            display: inline-block;
+            padding: 2px 10px;
+            background: #00C4CC;
+            color: white;
+            border-radius: 5px;
+            font-size: 12px;
+            font-weight: bold;
+            margin-right: 5px;
+        }
+
+        .sidebar {
+            width: 170px;
+            display: flex;
+            flex-direction: column;
+            border-left: 1px solid rgba(0,0,0,0.1);
+            background-color: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(10px);
+        }
+
+        .sidebar-box {
+            padding: 18px 10px;
+            border-bottom: 1px solid rgba(0,0,0,0.05);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            font-size: 13px;
+            transition: 0.3s;
+            text-decoration: none; 
+            color: #333;
+        }
+
+        .sidebar-box:hover { background-color: #00C2CC; color: #fff; }
+        .sidebar-box.active { color: #fff; font-weight: bold; background-color: #00C4CC; }
+
+    </style>
+</head>
+<body>
+
+    <header>
+        <a href="index.html" class="nav-left">MAYBY</a>
+        <a href="ดาวน์โหลด.html">ดาวน์โหลด Canva</a>
+        <a href="ดาวน์โหลด PDF.html">ดาวน์โหลด PDF</a>
+        <a href="เกี่ยวกับเรา.html">เกี่ยวกับเรา</a>
+        <a href="ติดต่อเรา.html">ติดต่อ</a>
+        <a href="แจ้งปัญหา.html">แจ้งปัญหา</a>
+    </header>
+
+    <div class="main-container">
+        <div class="content">
+            <div class="glass-card">
+                <h1>วิธีการดาวน์โหลดไอคอน</h1>
+
+                <div class="download-step">
+                    <div class="step-num">1</div>
+                    <div class="step-text">
+                        <h3>ค้นหาและเลือกไอคอน</h3>
+                        <p>ไปที่เมนู <b>"องค์ประกอบ" (Elements)</b> ค้นหาไอคอนที่ต้องการ แล้วคลิกหรือลากมาวางบนพื้นที่ทำงาน</p>
+                    </div>
+                </div>
+
+                <div class="download-step">
+                    <div class="step-num">2</div>
+                    <div class="step-text">
+                        <h3>เปิดเมนูแชร์</h3>
+                        <p>คลิกปุ่ม <b>"แชร์" (Share)</b> บริเวณมุมขวาบนของหน้าจอ</p>
+                    </div>
+                </div>
+
+                <div class="download-step">
+                    <div class="step-num">3</div>
+                    <div class="step-text">
+                        <h3>เลือกดาวน์โหลด</h3>
+                        <p>คลิกปุ่ม <b>"ดาวน์โหลด" (Download)</b> จากรายการเมนูที่ปรากฏ</p>
+                    </div>
+                </div>
+
+                <div class="download-step">
+                    <div class="step-num">4</div>
+                    <div class="step-text">
+                        <h3>เลือกประเภทไฟล์ (File Type)</h3>
+                        <p>
+                            <span class="file-badge">PNG</span> เหมาะที่สุดสำหรับไอคอนทั่วไป (ทำพื้นหลังโปร่งใสได้)<br>
+                            <span class="file-badge">SVG</span> เหมาะสำหรับกราฟิกเวกเตอร์ที่ขยายได้ไม่แตก (สำหรับสมาชิก Pro)<br>
+                            <span class="file-badge">JPG/PDF</span> เลือกใช้ตามความเหมาะสมของประเภทงาน
+                        </p>
+                    </div>
+                </div>
+
+                <div class="download-step">
+                    <div class="step-num">5</div>
+                    <div class="step-text">
+                        <h3>ตั้งค่าเพิ่มเติม (เฉพาะ Pro)</h3>
+                        <p>หากต้องการให้ไอคอนไม่มีพื้นหลังขาว ให้ติ๊กถูกที่ช่อง <b>"พื้นหลังโปร่งใส" (Transparent background)</b></p>
+                    </div>
+                </div>
+
+                <div class="download-step">
+                    <div class="step-num">6</div>
+                    <div class="step-text">
+                        <h3>กดดาวน์โหลด</h3>
+                        <p>คลิกปุ่ม <b>"ดาวน์โหลด"</b> อีกครั้งเพื่อบันทึกไฟล์ไอคอนลงในเครื่องของคุณ</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="sidebar">
+            <a href="Canva คืออะไร.html" class="sidebar-box">Canva คืออะไร</a>
+            <a href="วิธีการใช้งานเบื้องต้น.html" class="sidebar-box">วิธีใช้งานเบื้องต้น</a>
+            <a href="เคล็ดลับการใช้งาน canva.html" class="sidebar-box">เคล็ดลับการใช้งาน Canva</a>
+            <a href="วิธีการแทรกรูปภาพ.html" class="sidebar-box">วิธีการแทรกรูปและวิดีโอ</a>
+            <a href="ตั้งค่า Accout setting.html" class="sidebar-box">ตั้งค่า account setting</a>
+            <a href="วิธีการดาวน์โหลดไอคอน.html" class="sidebar-box active">วิธีการดาวน์โหลดไอคอน</a>
+            <a href="ทำความรู้จักเครื่องมือ.html" class="sidebar-box">ทำความรู้จักเครื่องมือ</a>
+            <a href="ส่วนประกอบของ canva.html" class="sidebar-box">ส่วนประกอบของ Canva</a>
+            <a href="Canva Free Or Pro.html" class="sidebar-box">Canva Free or Pro</a>
+        </div>
+    </div>
+
+</body>
+</html>
